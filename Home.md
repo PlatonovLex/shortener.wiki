@@ -70,9 +70,8 @@ To use a short link, just copy it into your browser's address bar.
 You can brows only your own statistic
 
 ## Used technologies
-program language - java 8
-server - embedded tomcat 
-
+* program language - java 8
+* server - embedded tomcat 
 * framworks: 
 * spring: MVC, boot, test, security, jpa. 
 * Validation: hibernate-validator
