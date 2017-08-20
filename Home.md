@@ -45,7 +45,26 @@ If app start successfully you will see:
 
 1. Open http://localhost:8080/ in your web browser
 If you saw the Swagger documentation page, then you did it right   
+
 ![StartPage](https://github.com/PlatonovLex/wikkiResources/blob/master/start.png)
 2. You can register account with the Swagger-ui, or with your rest-client
+
 ![Create Account](https://github.com/PlatonovLex/wikkiResources/blob/master/account.png)
-3. You shou
+
+To open a request form you should click on the figure 1. Next, if you want to select default request model, then you should click on figure 2. And finally click "try it out!" to send request.
+
+3. Register link
+
+![Register link](https://github.com/PlatonovLex/wikkiResources/blob/master/register.png)
+
+In order to take advantage of the functionality to add links and statistics, you must authorize. Click on the icon (figure 1). Next, enter the data from item 1 into the form. After that you can continue to use.
+
+After registering the link, you will get short
+
+To use a short link, just copy it into your browser's address bar.
+
+4. Statistic
+
+You can brows only your own statistic
+
+## Used technologies
