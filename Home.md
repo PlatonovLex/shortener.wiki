@@ -45,7 +45,7 @@ If app start successfully you will see:
 
 1. Open http://localhost:8080/ in your web browser
 If you saw the Swagger documentation page, then you did it right   
-
+![StartPage](https://github.com/PlatonovLex/wikkiResources/blob/master/start.png)
 2. You can register account with the Swagger-ui, or with your rest-client
-
+![Create Account](https://github.com/PlatonovLex/wikkiResources/blob/master/account.png)
 3. You shou
