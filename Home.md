@@ -10,6 +10,7 @@ To start app from compiled file:
 
 ## To start from code: 
 1. Clone repository:
+    
     git clone https://github.com/PlatonovLex/shortener.git
 2. Move to the shortner directory 
     cd shortener/
