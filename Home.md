@@ -73,13 +73,13 @@ You can brows only your own statistic
 program language - java 8
 server - embedded tomcat 
 
-framworks: 
-spring: MVC, boot, test, security, jpa. 
-Validation: hibernate-validator
-ORM: hibernate 
-DB: h2
-Log: log4j over slf4j 
-testing: testNg
-documentation: swagger
-project management: Maven 
-IDE: idea 
+* framworks: 
+* spring: MVC, boot, test, security, jpa. 
+* Validation: hibernate-validator
+* ORM: hibernate 
+* DB: h2
+* Log: log4j over slf4j 
+* testing: testNg
+* documentation: swagger
+* project management: Maven 
+* IDE: idea 
