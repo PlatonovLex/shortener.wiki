@@ -65,6 +65,21 @@ To use a short link, just copy it into your browser's address bar.
 
 4. Statistic
 
+![Statistic](https://github.com/PlatonovLex/wikkiResources/blob/master/statistic.png)
+
 You can brows only your own statistic
 
 ## Used technologies
+program language - java 8
+server - embedded tomcat 
+
+framworks: 
+spring: MVC, boot, test, security, jpa. 
+Validation: hibernate-validator
+ORM: hibernate 
+DB: h2
+Log: log4j over slf4j 
+testing: testNg
+documentation: swagger
+project management: Maven 
+IDE: idea 
