@@ -41,5 +41,11 @@ If app start successfully you will see:
 [2017-08-20 19:04:35.467] [INFO ] ru.platonov.shortener.ShortenerApplication:logStarted(57): Started ShortenerApplication in 30.297 seconds (JVM running for 33.24)
 ```
 
+## Application usage 
 
+1. Open http://localhost:8080/ in your web browser
+If you saw the Swagger documentation page, then you did it right   
 
+2. You can register account with the Swagger-ui, or with your rest-client
+
+3. You shou
