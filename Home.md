@@ -6,7 +6,7 @@ The Shortener is a service that stores short links associated with long links.
 
 To start app from compiled file: 
 1. [Download](https://drive.google.com/open?id=0B2iSjXb7l6Evc3pjY1VEaXd2YlU) compiled file 
-2. java -jar shortener-0.0.1.jar
+2. java -jar shortener-0.0.2.jar
 
 ## To start from code: 
 1. Clone repository:
@@ -33,7 +33,7 @@ If the assembly is successful, you will see:
 ```
 5. Start application with java
 ```
-java -jar shortener-0.0.1.jar
+java -jar shortener-0.0.2.jar
 ```
 If app start successfully you will see:
 ```
