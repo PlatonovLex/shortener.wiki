@@ -5,7 +5,7 @@ The Shortener is a service that stores short links associated with long links.
 ## Start from compiled file 
 
 To start app from compiled file: 
-1. [Download](https://drive.google.com/open?id=0B2iSjXb7l6Evc3pjY1VEaXd2YlU) compiled file 
+1. [Download](https://drive.google.com/open?id=0B2iSjXb7l6EvaW5EcWVXSEFBd3M) compiled file 
 2. java -jar shortener-0.0.2.jar
 
 ## To start from code: 
