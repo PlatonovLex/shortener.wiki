@@ -120,6 +120,8 @@ c) Retrieval of statistics
     </tr>
 <table>
 
+1.2. Redirecting
+Redirecting the client on the configured address with the configured http status.
 
 ## Start from compiled file 
 
