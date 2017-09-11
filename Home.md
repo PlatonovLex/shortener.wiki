@@ -6,10 +6,11 @@ The Shortener is a service that stores short links associated with long links.
 The service have two parts: configuration and user.
 
 1.1. Configuration part
-The configuration part is invoked using REST calls with JSON payload and is used for: 
-a) Opening of accounts
-b) Registration of URLs in the 'Shortener' service 
-c) Displaying stats
+The configuration part is invoked using REST calls with JSON payload and is used for:
+<p>
+a) Opening of accounts<br>
+b) Registration of URLs in the 'Shortener' service<br>
+c) Displaying stats<br>
 
 a) Opening of accounts
 <table>
@@ -26,14 +27,14 @@ a) Opening of accounts
     	<td>application/json</td>
     </tr>
     <tr>
-    	<td>Request Body</td>
+    	<td>Request body</td>
     	<td>JSON object with the following parameters:   
     		<li>AccountId (String, mandatory)</li>
 			Example: { AccountId : 'myAccountId'}
 		</td>
     </tr>
     <tr>
-    	<td>Reponse Type</td>
+    	<td>Reponse type</td>
     	<td>application/json</td>
     </tr>
     <tr>
@@ -69,7 +70,7 @@ b) Registration of URLs
     	<td>Authorization header with Basic authentication token</td>
     </tr>
     <tr>
-    	<td>Request Body</td>
+    	<td>Request body</td>
     	<td>JSON object with the following parameters:   
     		<li>url (mandatory, url that needs shortening)</li>
     		<li>redirectType : 301 | 302 (not mandatory, default 302)</li>
@@ -80,7 +81,7 @@ b) Registration of URLs
 		</td>
     </tr>
     <tr>
-    	<td>Reponse Type</td>
+    	<td>Reponse type</td>
     	<td>application/json</td>
     </tr>
     <tr>
@@ -107,7 +108,7 @@ c) Retrieval of statistics
     	<td>Set Authorization header and authenticate user</td>
     </tr>
     <tr>
-    	<td>Reponse Type</td>
+    	<td>Reponse type</td>
     	<td>application/json</td>
     </tr>
     <tr>
@@ -121,6 +122,7 @@ c) Retrieval of statistics
 <table>
 
 1.2. Redirecting
+<p>
 Redirecting the client on the configured address with the configured http status.
 
 ## Start from compiled file 
