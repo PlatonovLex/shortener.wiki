@@ -2,6 +2,125 @@
 
 The Shortener is a service that stores short links associated with long links.
 
+1. Basic architecture
+The service have two parts: configuration and user.
+
+1.1. Configuration part
+The configuration part is invoked using REST calls with JSON payload and is used for: 
+a) Opening of accounts
+b) Registration of URLs in the 'Shortener' service 
+c) Displaying stats
+
+a) Opening of accounts
+<table>
+    <tr>
+        <td>HTTP method</td>
+        <td>POST</td>
+    </tr>
+    <tr>
+    	<td>URI</td>
+    	<td>/account</td>
+    </tr>
+    <tr>
+    	<td>Request type</td>
+    	<td>application/json</td>
+    </tr>
+    <tr>
+    	<td>Request Body</td>
+    	<td>JSON object with the following parameters:   
+    		<li>AccountId (String, mandatory)</li>
+			Example: { AccountId : 'myAccountId'}
+		</td>
+    </tr>
+    <tr>
+    	<td>Reponse Type</td>
+    	<td>application/json</td>
+    </tr>
+    <tr>
+    	<td>Reponse</td>
+    	<td>We distinguish the successful from the unsuccessful registration. 
+    		Unsuccessful registration occurs only if the concerned account ID already exists. The parameters are as follows:
+  			<li>success: true | false</li>
+  			<li>description: Description of status, for example: account with that
+				ID already exists</li>
+  			<li>password: Returns only if the account was successfully created.
+				Automatically generated password length of 8 alphanumeric
+				characters</li>
+				Example {success: 'true', description: 'Your account is opened', password: 'xC345Fc0'}</td>
+    </tr>
+<table>
+
+b) Registration of URLs
+<table>
+    <tr>
+        <td>HTTP method</td>
+        <td>POST</td>
+    </tr>
+    <tr>
+    	<td>URI</td>
+    	<td>/register</td>
+    </tr>
+    <tr>
+    	<td>Request type</td>
+    	<td>application/json</td>
+    </tr>
+    <tr>
+    	<td>Request Headers</td>
+    	<td>Authorization header with Basic authentication token</td>
+    </tr>
+    <tr>
+    	<td>Request Body</td>
+    	<td>JSON object with the following parameters:   
+    		<li>url (mandatory, url that needs shortening)</li>
+    		<li>redirectType : 301 | 302 (not mandatory, default 302)</li>
+			Example: {
+				url: 'http://stackoverflow.com/questions/1567929/website-safe-data-
+				access-architecture-question?rq=1', redirectType : 301
+			}
+		</td>
+    </tr>
+    <tr>
+    	<td>Reponse Type</td>
+    	<td>application/json</td>
+    </tr>
+    <tr>
+    	<td>Reponse</td>
+    	<td>Response parameters in case of successful registration are as follows::
+  			<li>shortUrl (shortened URL)</li>
+				Example: { shortUrl: 'http://short.com/xYswlE'}
+		</td>
+    </tr>
+<table>
+
+c) Retrieval of statistics
+<table>
+    <tr>
+        <td>HTTP method</td>
+        <td>GET</td>
+    </tr>
+    <tr>
+    	<td>URI</td>
+    	<td>/statistic/{AccountId}</td>
+    </tr>
+    <tr>
+    	<td>Request Headers</td>
+    	<td>Set Authorization header and authenticate user</td>
+    </tr>
+    <tr>
+    	<td>Reponse Type</td>
+    	<td>application/json</td>
+    </tr>
+    <tr>
+    	<td>Reponse</td>
+    	<td>The server responds with a JSON object, key:value map, where the key is the registered URL, and the value is the number of this URL redirects.. Example:
+    		<br>{
+				<br>'http://myweb.com/someverylongurl/thensomedirectory/: 10, 'http://myweb.com/someverylongurl2/thensomedirectory2/: 4, 'http://myweb.com/someverylongurl3/thensomedirectory3/: 91,
+			<br>}
+		</td>
+    </tr>
+<table>
+
+
 ## Start from compiled file 
 
 To start app from compiled file: 
